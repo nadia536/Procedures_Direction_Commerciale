@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Direction Commerciale</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --primary: #7c3aed;
+    --secondary: #5b21b6;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --border: #e2e8f0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #374151, #7c3aed);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: -40px auto 40px;
+    padding: 20px;
+}
+
+/* CARDS */
+.section {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+}
+
+/* TITRES */
+.section h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* LIST */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* ITEMS */
+li {
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #ede9fe;
+    transform: translateX(5px);
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    color: var(--text);
+    display: block;
+}
+
+/* BADGE PR */
+.code {
+    background: #ede9fe;
+    color: #5b21b6;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fa-solid fa-briefcase"></i> Direction Commerciale</h1>
+    <p>Portail de documentation et gestion administrative</p>
+</header>
+
+<div class="container">
+
+<!-- SERVICE COMMERCIAL -->
+<div class="section">
+    <h2><i class="fa-solid fa-chart-line"></i> Service Commercial</h2>
+    <ul>
+        <li><a href="DIRECTION COMMERCIALE/PR00005.pdf" target="_blank"><span class="code">PR00005</span> Responsable Commercial</a></li>
+        <li><a href="DIRECTION COMMERCIALE/PR00040.pdf" target="_blank"><span class="code">PR00040</span> Directeur Commercial</a></li>
+        <li><a href="DIRECTION COMMERCIALE/PR00032.pdf" target="_blank"><span class="code">PR00032</span> Poste Commercial</a></li>
+    </ul>
+</div>
+
+<!-- ADMINISTRATION DES VENTES -->
+<div class="section">
+    <h2><i class="fa-solid fa-file-invoice"></i> Administration des ventes</h2>
+    <ul>
+        <li><a href="DIRECTION COMMERCIALE/PR00004.pdf" target="_blank"><span class="code">PR00004</span> Service ADV</a></li>
+        <li><a href="DIRECTION COMMERCIALE/PR00165.pdf" target="_blank"><span class="code">PR00165</span> Gestion règlements clients</a></li>
+        <li><a href="DIRECTION COMMERCIALE/PR00162.pdf" target="_blank"><span class="code">PR00162</span> Bons de livraison client</a></li>
+    </ul>
+</div>
+
+</div>
+
+</body>
+</html>
